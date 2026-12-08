@@ -1,6 +1,6 @@
 Multi-Agent RAG Assistant
 
-Author: Harsha CB
+Author: Jashwanth Reddy
 
 About the Project
 
@@ -62,6 +62,6 @@ Configure the following in your ".env" file:
 
 Author
 
-Harsha CB
+Jahwanth Reddy
 
 AI Developer | Python | Generative AI | Multi-Agent Systems
